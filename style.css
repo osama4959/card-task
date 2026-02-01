@@ -1,0 +1,48 @@
+
+.container {
+        background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    /* background-image: url(cillian-murphy-3840x2160-14929.jpg); */
+     font-family: Arial, sans-serif;
+    background-color: #c5c5c59d;
+    display : flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: auto;
+
+}
+
+
+
+.card { 
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-image: url(three-sisters-3840x2160-21162.jpg);
+    /* background-color:rgba(47, 79, 79, 0.747); */
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow:  4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    /* width: 300px; */
+}
+
+img {
+    border-radius: 50%;
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    margin-bottom: 15px;
+}
+.info-group {
+    margin: 15px;
+    font-size: 18px;
+}
+.info-group span:first-child {
+    font-weight: bold;
+    color: #ffffff;
+}
+
